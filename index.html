@@ -1,13 +1,44 @@
+
 <!DOCTYPE html>
 <html lang="si">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243a">
   <title>VOICE UP 2.0</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f5f9;
+    }
+    header {
+      background: #10243a;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+    }
+    header h1 { margin: 0; }
+    header p { margin-bottom: 0; }
+    iframe {
+      display: block;
+      width: 100%;
+      height: calc(100vh - 100px);
+      border: 0;
+      background: white;
+    }
+  </style>
 </head>
 <body>
-  <h1>VOICE UP 2.0</h1>
-  <p>ඔබේ හඬ අපට කියන්න</p>
-  <p>Voice Up සේවාව වෙත ඔබව සාදරයෙන් පිළිගනිමු!</p>
+  <header>
+    <h1>VOICE UP 2.0</h1>
+    <p>ඔබේ හඬ අපට කියන්න</p>
+  </header>
+
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbyRxCQa0xoLuWLF-dIFiEjSHUKGSBFhtotF2J9mJd3Ua8lHGdRyLub0mZQC_rLVNBHc/exec"
+    allow="camera; microphone">
+  </iframe>
 </body>
 </html>
