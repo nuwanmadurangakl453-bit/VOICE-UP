@@ -15,7 +15,7 @@ public class MainActivity extends Activity {
     private WebView webView;
 
     private static final String APP_URL =
-        "https://nuwanmadurangakl453-bit.github.io/VoiceUp/";
+        "https://nuwanmadurangak453-bit.github.io/VOICE-UP/";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
